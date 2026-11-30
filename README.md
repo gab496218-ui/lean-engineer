@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="lean-engineer logo: two blocks plugged together to form an L" width="128">
+
 # lean-engineer
 
 **An extension to an extension.** A Claude Code skill that works alongside [Ponytail](https://github.com/DietrichGebert/ponytail).
@@ -31,3 +33,7 @@ Compaction summarizes older messages, so small details can be lost. The skill do
 ## Status
 
 The skill's own savings have not been benchmarked. It is instructions only: no hooks, no scripts, no network calls.
+
+## Credits
+
+Made by [gab496218-ui](https://github.com/gab496218-ui) with Claude, which wrote the skill and drew the logo.
