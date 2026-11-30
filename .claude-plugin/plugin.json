@@ -1,0 +1,5 @@
+{
+  "name": "lean-engineer",
+  "description": "An extension to an extension: spends fewer tokens on tool calls and context, alongside Ponytail.",
+  "version": "0.1.0"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "lean-engineer",
+  "owner": { "name": "gab496218-ui" },
+  "plugins": [
+    { "name": "lean-engineer", "source": "./", "description": "An extension to an extension: a token-saving companion to Ponytail." }
+  ]
+}
